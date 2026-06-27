@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Music App</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="navbar">
+    <div class="logo">Musicify</div>
+
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="playlist.html">Playlists</a>
+        <a href="artist.html">Artists</a>
+        <a href="premium.html">Premium</a>
+        <a href="login.html">Login</a>
+    </div>
+</div>
+
+<div class="sidebar">
+   <h2>Musicify</h2>
+
+   <a href="#">Home</a>
+   <a href="#">Search</a>
+   <a href="#">Library</a>
+   <a href="#">Liked Songs</a>
+</div>
+<div class="hero">
+    <h1>Feel The Music</h1>
+    <p>Stream millions of songs anytime</p>
+    <button class="btn">Start Listening</button>
+</div>
+
+<div class="section">
+    <h2>Trending Albums</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="images/album1.jpg">
+            <h3>Night Vibes</h3>
+            <p>Top Hits</p>
+        </div>
+
+        <div class="card">
+            <img src="images/album2.jpg">
+            <h3>Chill Beats</h3>
+            <p>Relax Music</p> 
+        </div>
+
+    </div>
+</div>
+
+<div class="player">
+    <audio id="audio" src="audio/song.mp3"></audio>
+    <button class="btn" onclick="playSong()">Play / Pause</button>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
